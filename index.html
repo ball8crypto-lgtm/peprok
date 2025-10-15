@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Peprok | The first AI Pepe Grok‑style bot</title>
+  <meta name="description" content="Peprok — the first AI Pepe, Grok‑style bot. Black and white minimalist site." />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap">
+  <style>
+    body {margin:0;font-family:'Inter',sans-serif;background:#000;color:#fff;overflow-x:hidden;}
+    a{text-decoration:none;color:#fff}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;position:fixed;width:100%;top:0;z-index:10;background:rgba(0,0,0,.8);backdrop-filter:blur(8px);}
+    header h1{font-weight:800;letter-spacing:1px;}
+    nav a{margin-left:24px;font-weight:400;color:#bbb;}
+    nav a:hover{color:#fff;}
+    .hero{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px;}
+    .hero h2{font-size:4rem;margin:0;}
+    .hero p{max-width:600px;color:#aaa;font-size:1.1rem;line-height:1.5;}
+    .section{padding:120px 20px;text-align:center;max-width:800px;margin:auto;}
+    h3{font-size:2rem;margin-bottom:20px;}
+    p{color:#bbb;line-height:1.6;}
+    footer{text-align:center;padding:60px 20px;border-top:1px solid rgba(255,255,255,.1);color:#888;font-size:.9rem;}
+    .logo{width:120px;margin-bottom:40px;filter:invert(1);}
+    @keyframes float{0%{transform:translateY(0);}50%{transform:translateY(-10px);}100%{transform:translateY(0);}}
+    .floating{animation:float 5s ease-in-out infinite;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PEPROK</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#buy">Buy</a>
+      <a href="#socials">Socials</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="logo.png" alt="Peprok logo" class="logo floating" />
+    <h2>The First AI Pepe — Grok‑Style</h2>
+    <p>$PEPROK merges meme culture with Grok-level AI intelligence — a witty, minimalist, black & white Pepe built to think fast and talk sharper.</p>
+  </section>
+
+  <section id="about" class="section">
+    <h3>About Peprok</h3>
+    <p>Peprok is the fusion of <strong>Pepe</strong> and <strong>Grok</strong> — an intelligent meme bot that keeps the humor, loses the chaos, and delivers smart, crisp responses in classic monochrome style.</p>
+  </section>
+
+  <section id="features" class="section">
+    <h3>Features</h3>
+    <p>⚡ Grok‑style AI core — fast, contextual, and unapologetically witty.<br>
+       🧠 Meme‑native personality with minimal design.<br>
+       💬 Deployed across chat, socials, and soon on‑chain.<br>
+       🖤 100% black and white aesthetic. No noise, just signal.</p>
+  </section>
+
+  <section id="buy" class="section">
+    <h3>Launch</h3>
+    <p>$PEPROK launches as the first AI meme agent — sharp, minimal, and entirely on‑brand. A collectible, a bot, and a statement in design.</p>
+  </section>
+
+  <section id="socials" class="section">
+    <h3>Socials</h3>
+    <p><a href="#">Twitter / X</a> • <a href="#">Telegram</a> • <a href="#">GitHub</a></p>
+  </section>
+
+  <footer>
+    <p>© <script>document.write(new Date().getFullYear())</script> Peprok — The AI Pepe. Minimalism is the new color.</p>
+  </footer>
+
+  <script>
+    document.addEventListener('scroll',()=>{
+      const header=document.querySelector('header');
+      if(window.scrollY>60){header.style.background='rgba(0,0,0,0.95)';}
+      else{header.style.background='rgba(0,0,0,0.8)';}
+    });
+  </script>
+</body>
+</html>
